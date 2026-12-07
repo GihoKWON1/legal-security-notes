@@ -22,6 +22,7 @@ legal-security-notes/
 ## 현재 다루는 사건
 
 - [2026-11 Java4Shell (CVE-2026-114938)](docs/2026-11-java4shell-cve-2026-114938/01-분석.md) — OpenJDK Base64 디코더 메모리 손상 취약점
+- [2026-12 양자내성암호(PQC) 전환과 한국의 준비 현황](docs/2026-12-pqc-korea/01-분석.md) — 사건이 아닌 주제 연구 (초안, tools/lab 없음)
 
 ## 작업 원칙
 
