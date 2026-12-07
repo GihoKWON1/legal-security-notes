@@ -23,6 +23,7 @@ legal-security-notes/
 
 - [2026-11 Java4Shell (CVE-2026-114938)](docs/2026-11-java4shell-cve-2026-114938/01-분석.md) — OpenJDK Base64 디코더 메모리 손상 취약점
 - [2026-12 양자내성암호(PQC) 전환과 한국의 준비 현황](docs/2026-12-pqc-korea/01-분석.md) — 사건이 아닌 주제 연구 (초안, tools/lab 없음)
+- [2026-12 AI가 발견한 격자암호 양자 알고리즘 논문과 암호화폐·양자컴퓨터·보안주 충격](docs/2026-12-ai-lattice-crypto-scare/01-분석.md) — 공부 안내서 (본문은 작성자가 채움)
 
 ## 작업 원칙
 
